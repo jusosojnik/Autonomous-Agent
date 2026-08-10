@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>p5.js Sketch</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        form {
+            display: flex;
+            justify-content: space-between;
+        }
+        .container {
+            margin-bottom: 20px;
+        }
+        .label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .slider-label {
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+    <h2>Agent Configuration UI</h2>
+    <form id="agentForm">
+        <div class="container">
+            <label for="num-agents" class="label">Number of Start Agents:</label>
+            <input type="number" id="num-agents" name="numAgents" min="1" step="1" required>
+        </div>
+
+        <div class="container">
+            <label for="size-agents" class="label">Size of Agents:</label>
+            <input type="number" id="size-agents" name="numAgents" min="0.1" step="0.1" required>
+        </div>
+
+        <div class="container">
+            <label for="size-agents" class="label">Velocity:</label>
+            <input type="number" id="velocity-agents" name="numAgents" min="0" step="1" required>
+        </div>
+
+        <div class="container">
+            <label for="size-agents" class="label">Viewing Angle:</label>
+            <input type="number" id="view-angle" name="numAgents" min="0" max="360" step="1" required>
+        </div>
+
+        <div class="container">
+            <label class="label">Wander:</label>
+            <input type="radio" id="wander-true" name="wander" value="true">
+            <label for="wander-true">True</label>
+            <input type="radio" id="wander-false" name="wander" value="false" checked>
+            <label for="wander-false">False</label>
+        </div>
+
+        <div class="container">
+            <label class="label">Containment:</label>
+            <input type="radio" id="containment-true" name="containment" value="true">
+            <label for="containment-true">True</label>
+            <input type="radio" id="containment-false" name="containment" value="false" checked>
+            <label for="containment-false">False</label>
+        </div>
+
+        <button type="submit">START</button>
+    </form>
+    
+    <script src="p5/p5.js"></script>
+    <script src="flock.js"></script>
+    <script src="boid.js"></script>
+    <script src="agent.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
